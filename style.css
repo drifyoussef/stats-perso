@@ -1,0 +1,7 @@
+body { margin: 0; background: #0f1117; color: #e8e8ee; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+h1 { font-size: 30px; margin: 0 0 8px; }
+h2 { font-size: 19px; margin: 32px 0 8px; }
+a { color: #9b7bff; }
+.date { color: #8a8fa3; margin-top: 0; }
+hr { border: 0; border-top: 1px solid #2a2f3d; margin: 40px 0 16px; }
